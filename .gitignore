@@ -1,0 +1,19 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# DuckDB Temporary WAL Files
+*.duckdb.wal
+*.duckdb.tmp
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
